@@ -1,0 +1,15 @@
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\bin\Debug\net6.0\DesingPatterns.exe
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\bin\Debug\net6.0\DesingPatterns.deps.json
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\bin\Debug\net6.0\DesingPatterns.runtimeconfig.json
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\bin\Debug\net6.0\DesingPatterns.dll
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\bin\Debug\net6.0\DesingPatterns.pdb
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.csproj.AssemblyReference.cache
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.AssemblyInfoInputs.cache
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.AssemblyInfo.cs
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.csproj.CoreCompileInputs.cache
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.dll
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\refint\DesingPatterns.dll
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.pdb
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\DesingPatterns.genruntimeconfig.cache
+C:\Users\DAVID.CUBIDES\RiderProjects\DesingPatterns\DesingPatterns\obj\Debug\net6.0\ref\DesingPatterns.dll

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesingPatterns", "DesingPatterns\DesingPatterns.csproj", "{C1D808E0-981E-42DD-BAA6-A4DEA5C41D5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesingPatternsAsp", "DesingPatternsAsp\DesingPatternsAsp.csproj", "{F6EA9AF4-E3C8-404A-A07E-94CD218C9E99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tools", "Tools\Tools.csproj", "{E6CDCE97-100D-48D3-998D-457D0148ABAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1D808E0-981E-42DD-BAA6-A4DEA5C41D5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1D808E0-981E-42DD-BAA6-A4DEA5C41D5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1D808E0-981E-42DD-BAA6-A4DEA5C41D5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1D808E0-981E-42DD-BAA6-A4DEA5C41D5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6EA9AF4-E3C8-404A-A07E-94CD218C9E99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6EA9AF4-E3C8-404A-A07E-94CD218C9E99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6EA9AF4-E3C8-404A-A07E-94CD218C9E99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6EA9AF4-E3C8-404A-A07E-94CD218C9E99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6CDCE97-100D-48D3-998D-457D0148ABAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6CDCE97-100D-48D3-998D-457D0148ABAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6CDCE97-100D-48D3-998D-457D0148ABAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6CDCE97-100D-48D3-998D-457D0148ABAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
